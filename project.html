@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Projects | Portfolio</title>
+
+<style>
+body{
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: black;
+    color: white;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+}
+
+/* outer container */
+.container{
+    text-align: center;
+    width: 85%;
+    padding: 30px;
+    border: 3px solid #d8bff5;
+    border-radius: 15px;
+}
+
+/* typing heading */
+h1{
+    font-size: 34px;
+    color: white;
+    overflow: hidden;
+    white-space: nowrap;
+    border-right: 3px solid white;
+    width: 0;
+    margin: auto;
+    animation: typing 3s steps(20, end) forwards, blink 0.7s infinite;
+}
+
+.project-card{
+    background: #e6e6fa;
+    color: black;
+    margin: 15px auto;
+    padding: 20px;
+    border-radius: 12px;
+    max-width: 600px;
+    opacity: 0;
+    animation: fadePop 0.8s ease forwards;
+}
+
+/* animation delay */
+.project-card:nth-child(2){ animation-delay: 0.2s; }
+.project-card:nth-child(3){ animation-delay: 0.4s; }
+.project-card:nth-child(4){ animation-delay: 0.6s; }
+
+/* button */
+.btn{
+    margin-top: 25px;
+    display: inline-block;
+    padding: 12px 20px;
+    background: #e6e6fa;
+    color: black;
+    text-decoration: none;
+    font-weight: bold;
+    border-radius: 8px;
+    transition: 0.3s;
+}
+
+.btn:hover{
+    transform: scale(1.05);
+    background: #d8bff5;
+}
+
+/* animations */
+@keyframes fadePop{
+    0%{
+        transform: translateY(30px) scale(0.9);
+        opacity: 0;
+    }
+    100%{
+        transform: translateY(0) scale(1);
+        opacity: 1;
+    }
+}
+
+/* typing effect */
+@keyframes typing{
+    from{ width: 0; }
+    to{ width: 200px; }
+}
+
+/* cursor blink */
+@keyframes blink{
+    50%{ border-color: transparent; }
+}
+</style>
+</head>
+
+<body>
+
+<div class="container">
+
+    <h1>My Projects</h1>
+
+    <div class="project-card">
+        <h3>Password Strength Checker</h3>
+        <p>Python-based application that evaluates password strength and improves security.</p>
+    </div>
+
+    <div class="project-card">
+        <h3>ATM Simulator</h3>
+        <p>Java OOP project featuring deposit, withdrawal, and balance enquiry functions.</p>
+    </div>
+
+    <div class="project-card">
+        <h3>Simple Quiz (MCQ)</h3>
+        <p>Python program that asks multiple choice questions, checks answers, and shows final score.</p>
+    </div>
+
+    <a class="btn" href="https://github.com/deepikayandeepika-alt" target="_blank">
+        View More Projects
+    </a>
+
+</div>
+
+</body>
+</html>

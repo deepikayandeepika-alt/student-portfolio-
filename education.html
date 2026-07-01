@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Education | Portfolio</title>
+
+<style>
+body{
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: black;
+    color: white;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+}
+.container{
+    text-align: center;
+    width: 85%;
+    padding: 30px;
+    border: 3px solid #d8bff5; /* light lavender border */
+    border-radius: 15px;
+}
+
+/* heading */
+h1{
+    font-size: 34px;
+    margin-bottom: 30px;
+    display: inline-block;
+    padding-bottom: 10px;
+    border-bottom: 2px solid #d8bff5;
+    color: white;
+    animation: pop 1s ease-out;
+}
+
+/* FULL LAVENDER BOX */
+.edu-card{
+    background: #e6e6fa; /* full lavender */
+    color: black;
+    margin: 15px auto;
+    padding: 20px;
+    border-radius: 12px;
+    max-width: 550px;
+    font-size: 16px;
+    opacity: 0;
+    animation: fadePop 0.8s ease forwards;
+}
+
+/* animation delay */
+.edu-card:nth-child(2){ animation-delay: 0.2s; }
+.edu-card:nth-child(3){ animation-delay: 0.4s; }
+.edu-card:nth-child(4){ animation-delay: 0.6s; }
+
+/* text */
+.edu-card h3{
+    font-size: 20px;
+    margin-bottom: 10px;
+}
+
+.edu-card p{
+    margin: 6px 0;
+}
+
+/* animations */
+@keyframes pop{
+    0%{
+        transform: scale(0.5);
+        opacity: 0;
+    }
+    100%{
+        transform: scale(1);
+        opacity: 1;
+    }
+}
+
+@keyframes fadePop{
+    0%{
+        transform: translateY(30px) scale(0.9);
+        opacity: 0;
+    }
+    100%{
+        transform: translateY(0) scale(1);
+        opacity: 1;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<div class="container">
+
+    <h1>My Education</h1>
+
+    <div class="edu-card">
+        <h3>B.E Computer Science Engineering</h3>
+        <p>Prince Dr. K. Vasudevan College of Engineering</p>
+        <p>Currently: 2nd Year</p>
+    </div>
+
+    <div class="edu-card">
+        <h3>Higher Secondary (12th Grade)</h3>
+        <p>Christ The King Matric Higher Secondary School</p>
+        <p>Year: 2025</p>
+        <p>Percentage: 77%</p>
+    </div>
+
+    <div class="edu-card">
+        <h3>Secondary School (10th Grade)</h3>
+        <p>Year: 2023</p>
+        <p>Percentage: 83%</p>
+    </div>
+
+</div>
+
+</body>
+</html>
+

@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Contact | Portfolio</title>
+
+<style>
+body{
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: black;
+    color: white;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+}
+
+/* container */
+.container{
+    text-align: center;
+    width: 85%;
+    padding: 30px;
+    border: 3px solid #d8bff5;
+    border-radius: 15px;
+}
+
+/* heading */
+h1{
+    font-size: 34px;
+    margin-bottom: 20px;
+    color: white;
+    animation: pop 1s ease-out;
+    border-bottom: 2px solid #d8bff5;
+    display: inline-block;
+    padding-bottom: 8px;
+}
+
+/* info section */
+.info{
+    margin-bottom: 20px;
+    font-size: 16px;
+    line-height: 2;
+}
+
+/* links */
+.info a{
+    color: #e6e6fa;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.info a:hover{
+    text-decoration: underline;
+}
+
+/* icons */
+.icon{
+    margin-right: 6px;
+}
+
+/* form box */
+.form-box{
+    background: #e6e6fa;
+    padding: 25px;
+    border-radius: 12px;
+    max-width: 500px;
+    margin: auto;
+    color: black;
+    opacity: 0;
+    animation: fadePop 0.8s ease forwards;
+}
+
+/* inputs */
+input, textarea{
+    width: 90%;
+    padding: 10px;
+    margin: 10px 0;
+    border: 1px solid #aaa;
+    border-radius: 8px;
+    font-size: 15px;
+}
+
+/* button */
+button{
+    background: black;
+    color: white;
+    border: none;
+    padding: 10px 18px;
+    margin-top: 10px;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+button:hover{
+    transform: scale(1.05);
+    background: #333;
+}
+
+/* animations */
+@keyframes pop{
+    0%{ transform: scale(0.5); opacity: 0; }
+    100%{ transform: scale(1); opacity: 1; }
+}
+
+@keyframes fadePop{
+    0%{ transform: translateY(30px) scale(0.9); opacity: 0; }
+    100%{ transform: translateY(0) scale(1); opacity: 1; }
+}
+</style>
+</head>
+
+<body>
+
+<div class="container">
+
+    <h1>Let’s Connect</h1>
+
+    <div class="info">
+    <p>📧 Email: yourname@gmail.com</p>
+
+    <p>
+         GitHub: 
+        <a href="https://github.com/deepikayandeepika-alt" target="_blank">
+            https://github.com/deepikayandeepika-alt
+        </a>
+    </p>
+
+    <p>
+         LinkedIn: 
+        <a href="https://www.linkedin.com/in/deepika-s-85779a386/" target="_blank">
+            https://linkedin.com/in/deepika-s-85779a386
+        </a>
+    </p>
+</div>
+
+ <div class="form-box">
+        <form>
+            <input type="text" placeholder="Your Name" required><br>
+            <input type="email" placeholder="Your Email" required><br>
+            <textarea rows="4" placeholder="Your Message"></textarea><br>
+            <button type="submit">Send Message</button>
+        </form>
+    </div>
+
+</div>
+
+</body>
+</html>
